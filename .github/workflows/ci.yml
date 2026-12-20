@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build (locked)
+        run: cargo build --locked
+
+      - name: Run tests (locked)
+        run: cargo test --locked
+
+      - name: Self-audit clean example pack
+        run: cargo run --locked -- audit examples/clean --as-of 2026-12-19 --strict

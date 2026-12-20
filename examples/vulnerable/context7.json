@@ -1,0 +1,13 @@
+{
+  "name": "vulnerable-docs-pack",
+  "version": "latest",
+  "updated_at": "2025-01-01",
+  "entries": [
+    {
+      "title": "Floating Entry",
+      "url": "https://github.com/example/repo/blob/main/docs/index.md",
+      "version": "main",
+      "content": "Synthetic entry demonstrating missing source_url/license, stale date, and floating refs."
+    }
+  ]
+}

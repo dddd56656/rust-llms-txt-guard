@@ -1,0 +1,21 @@
+{
+  "name": "example-docs-pack",
+  "version": "1.2.3",
+  "source_url": "https://github.com/example/docs-pack",
+  "license": "MIT",
+  "updated_at": "2026-12-10",
+  "entries": [
+    {
+      "title": "Overview",
+      "url": "docs/overview.md",
+      "version": "1.2.3",
+      "content": "Concise overview of safe offline context-pack auditing with pinned SemVer metadata."
+    },
+    {
+      "title": "Policy Guide",
+      "url": "docs/policy.md",
+      "version": "1.2.3",
+      "content": "Guide for configuring maximum age, chunk budgets, rule overrides, and expiring suppressions."
+    }
+  ]
+}

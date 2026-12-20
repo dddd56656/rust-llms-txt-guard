@@ -1,0 +1,127 @@
+# Vulnerable Full Bundle
+
+## Repeated Section A
+
+This onboarding paragraph is intentionally repeated across two sections to trigger duplicate chunk bloat detection in AI-agent context packs.
+
+## Repeated Section B
+
+This onboarding paragraph is intentionally repeated across two sections to trigger duplicate chunk bloat detection in AI-agent context packs.
+
+## Oversized Reference Section
+
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 
+Sample documentation sentence for estimating token budget usage accurately. Sample documentation sentence for estimating token budget usage accurately. 

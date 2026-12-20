@@ -1,0 +1,13 @@
+/target/
+*.pdb
+*.exe
+*.dll
+*.lib
+*.exp
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example

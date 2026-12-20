@@ -1,0 +1,25 @@
+[package]
+name = "rust-llms-txt-guard"
+version = "0.1.0"
+edition = "2021"
+description = "Offline Rust auditor for llms.txt and AI-agent docs context packs"
+license = "MIT"
+repository = "https://github.com/dddd56656/rust-llms-txt-guard"
+readme = "README.md"
+keywords = ["llms-txt", "context-pack", "prompt-injection", "sarif", "audit"]
+categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "ltg"
+path = "src/main.rs"
+
+[lib]
+name = "rust_llms_txt_guard"
+path = "src/lib.rs"
+
+[dependencies]
+regex = "1.13.2"
+semver = "1.0.28"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+walkdir = "2.5.1"

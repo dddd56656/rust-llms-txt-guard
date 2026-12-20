@@ -1,0 +1,26 @@
+{
+  "max_age_days": 60,
+  "max_chunk_tokens": 3500,
+  "max_total_tokens": 18000,
+  "similarity_threshold": 0.85,
+  "rules": {
+    "LTG009": {
+      "enabled": true,
+      "severity": "error"
+    }
+  },
+  "suppressions": [
+    {
+      "rule_id": "LTG005",
+      "path": "llms.txt",
+      "reason": "Temporary migration waiver for floating reference demo",
+      "expires": "2027-06-30"
+    },
+    {
+      "rule_id": "LTG004",
+      "path": "context7.json",
+      "reason": "Legacy freshness waiver intentionally expired for verification",
+      "expires": "2026-01-01"
+    }
+  ]
+}

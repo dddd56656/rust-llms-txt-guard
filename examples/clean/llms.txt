@@ -1,0 +1,13 @@
+# Example Docs Pack
+
+> Clean offline documentation index demonstrating valid llms.txt structure and safe agent context hygiene.
+
+## Guides
+
+- [Overview](docs/overview.md): Architecture overview and offline usage principles.
+- [Policy Guide](docs/policy.md): Configure token budgets, freshness thresholds, and expiring suppressions.
+
+## Optional
+
+- [llms.txt Proposal](https://llmstxt.org/): Specification reference for structured LLM documentation indexes.
+- [Context7 Repository](https://github.com/upstash/context7): Upstream inspiration for AI-agent docs context packs.
